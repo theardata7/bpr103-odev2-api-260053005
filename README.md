@@ -1,0 +1,36 @@
+# BPR 103 Ödev 2 – Kafe Sipariş Sistemi
+
+- Ders Kodu: BPR 103
+- Ders Adı: Web Tasarımı ve Kodlama
+- Dönem: 2026-2027 Güz
+- Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+- Ödev No: 2
+- Ödev Adı: Kafe Sipariş Sistemi
+- Öğrenci Adı Soyadı: Arda Ataseven
+- Öğrenci No: 260053005
+- Program: Bilgisayar Programcılığı
+- GitHub Kullanıcı Adı: theardata7
+- GitHub Repo Linki: https://github.com/theardata7/bpr103-odev2-api-260053005, https://github.com/theardata7/bpr103-odev2-web-260053005
+- Yayın Adresi (Ön Yüz): https://theardata7.github.io/bpr103-odev2-web-260053005/
+- API Adresi: Yerel geliştirme için http://localhost:3000
+
+## Velmora Beach Café • İlk gün
+
+Depo ve yayın adresleri planlanan adreslerdir. Bu sürüm yerelde menü incelemek içindir. Node 24.2+ ile klasörde `npm ci` ardından `npm run dev` çalıştırın.
+
+Test için `npm test` çalıştırın. İlk sürümde yalnızca okuma yolları açıktır.
+
+| Yöntem | Yol | Sonuç |
+|---|---|---|
+| GET | / | 200 |
+| GET | /api/urunler | 200 veya 400 |
+| GET | /api/urunler/istatistik | 200 |
+| GET | /api/urunler/:id | 200, 400 veya 404 |
+
+API adresinde konsoldan deneyin.
+
+```js
+fetch('/api/urunler?kategori=kahve&enFazlaFiyat=100&stokta=true&vejetaryen=true&ara=kahve&sirala=fiyat-artan').then(r => r.json()).then(console.log)
+```
+
+Kod ve test geliştirmede ChatGPT kullanıldı.
