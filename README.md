@@ -16,7 +16,7 @@
 
 ## Velmora Beach Café • İlk gün
 
-Depo ve yayın adresleri planlanan adreslerdir. Bu sürüm yerelde menü incelemek içindir. Node 24.2+ ile klasörde `npm ci` ardından `npm run dev` çalıştırın.
+Velmora menüsü 13 kategoride 168 ürün içerir. Ödev 2 fiyat tavanı nedeniyle 48 fiyat 2000 TL ile sınırlandı. Node 24.2+ ile klasörde `npm ci` ardından `npm run dev` çalıştırın.
 
 Test için `npm test` çalıştırın. İlk sürümde yalnızca okuma yolları açıktır.
 
@@ -30,7 +30,7 @@ Test için `npm test` çalıştırın. İlk sürümde yalnızca okuma yolları a
 API adresinde konsoldan deneyin.
 
 ```js
-fetch('/api/urunler?kategori=kahve&enFazlaFiyat=100&stokta=true&vejetaryen=true&ara=kahve&sirala=fiyat-artan').then(r => r.json()).then(console.log)
+fetch('/api/urunler?kategori=sicak-icecekler&enFazlaFiyat=500&stokta=true&vejetaryen=true&ara=espresso&sirala=fiyat-artan').then(r => r.json()).then(console.log)
 ```
 
 Kod ve test geliştirmede ChatGPT kullanıldı.

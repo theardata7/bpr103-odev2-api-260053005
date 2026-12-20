@@ -11,11 +11,11 @@ test('Menü okuma, filtreler ve hata durumları', async t => {
   const liste = await veri('')
   const ozet = await veri('/istatistik')
   assert.equal(ozet.urunSayisi, liste.length)
-  assert.ok(liste.length >= 16 && ozet.stoktaOlmayan >= 2)
+  assert.ok(liste.length >= 168 && ozet.stoktaOlmayan >= 2)
   assert.ok(Object.values(ozet.kategoriler).every(n => n >= 3))
   assert.equal((await veri('/1')).ad, liste[0].ad)
-  const sonuc = await veri('?kategori=tatli&ara=ÇİKOLATA&vejetaryen=true&stokta=true&enFazlaFiyat=200&sirala=fiyat-artan')
-  assert.deepEqual(sonuc.map(u => u.id), [10])
+  const sonuc = await veri('?kategori=tatlilar&ara=ÇİKOLATA&vejetaryen=true&stokta=true&enFazlaFiyat=600&sirala=fiyat-artan')
+  assert.deepEqual(sonuc.map(u => u.id), [75,73,77])
   for (const yol of ['?kategori=', '?stokta=false','?vejetaryen=0','?sirala=ad','?enFazlaFiyat=','/abc']) {
     assert.equal((await getir(yol)).status,400)
   }

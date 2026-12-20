@@ -1,4 +1,18 @@
-export const KATEGORILER = ['soguk-icecek','kahve','tatli','atistirmalik']
+export const KATEGORILER = [
+  "sicak-icecekler",
+  "soguk-icecekler",
+  "kahvaltilar",
+  "burger-sandvicler",
+  "pizza-makarnalar",
+  "salata-atistirmaliklar",
+  "tatlilar",
+  "biralar",
+  "saraplar",
+  "kokteyller",
+  "viskiler",
+  "rakilar",
+  "diger-alkoller"
+]
 
 export function sorguHatasi(q) {
   if (Object.values(q).some(x => typeof x !== 'string')) return 'Her ölçütü bir kez gönderin.'

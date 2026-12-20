@@ -1,146 +1,1514 @@
 [
   {
     "id": 1,
-    "ad": "Kızılkule Fizz",
-    "kategori": "soguk-icecek",
-    "fiyat": 165,
-    "aciklama": "Kan portakalı, nar, taze biberiye ve soda.",
+    "ad": "Espresso",
+    "kategori": "sicak-icecekler",
+    "fiyat": 190,
+    "aciklama": "Yoğun aromalı klasik espresso.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 2,
-    "ad": "Naneli limonata",
-    "kategori": "soguk-icecek",
-    "fiyat": 110,
-    "aciklama": "Alanya limonu ve bahçeden nane.",
+    "ad": "Americano",
+    "kategori": "sicak-icecekler",
+    "fiyat": 240,
+    "aciklama": "Espresso ve sıcak su ile hazırlanan kahve.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 3,
-    "ad": "Şeftalili buzlu çay",
-    "kategori": "soguk-icecek",
-    "fiyat": 125,
-    "aciklama": "Demleme siyah çay ve şeftali dilimleri.",
+    "ad": "Cappuccino",
+    "kategori": "sicak-icecekler",
+    "fiyat": 290,
+    "aciklama": "Espresso ve kadifemsi süt köpüğü.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 4,
-    "ad": "Muzlu shake",
-    "kategori": "soguk-icecek",
-    "fiyat": 155,
-    "aciklama": "Yerli muz, süt ve vanilyalı dondurma.",
+    "ad": "Caffè Latte",
+    "kategori": "sicak-icecekler",
+    "fiyat": 310,
+    "aciklama": "Espresso ve buharda ısıtılmış süt.",
     "vejetaryen": true,
-    "stokta": false
+    "stokta": true
   },
   {
     "id": 5,
-    "ad": "Espresso",
-    "kategori": "kahve",
-    "fiyat": 85,
-    "aciklama": "Çift shot, orta kavrum.",
+    "ad": "Flat White",
+    "kategori": "sicak-icecekler",
+    "fiyat": 330,
+    "aciklama": "Çift shot espresso ve ince süt köpüğü.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 6,
-    "ad": "Buzlu latte",
-    "kategori": "kahve",
-    "fiyat": 145,
-    "aciklama": "Soğuk süt, buz ve espresso.",
+    "ad": "Mocha",
+    "kategori": "sicak-icecekler",
+    "fiyat": 350,
+    "aciklama": "Espresso, süt ve Belçika çikolatası.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 7,
-    "ad": "Türk kahvesi",
-    "kategori": "kahve",
-    "fiyat": 90,
-    "aciklama": "Lokum ve su ile servis edilir.",
+    "ad": "Caramel Macchiato",
+    "kategori": "sicak-icecekler",
+    "fiyat": 380,
+    "aciklama": "Vanilya, espresso, süt ve karamel sosu.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 8,
-    "ad": "Flat white",
-    "kategori": "kahve",
-    "fiyat": 135,
-    "aciklama": "İnce süt köpüğü ve ristretto.",
+    "ad": "Türk Kahvesi",
+    "kategori": "sicak-icecekler",
+    "fiyat": 220,
+    "aciklama": "Geleneksel Türk kahvesi ve lokum.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 9,
-    "ad": "Limonlu tart",
-    "kategori": "tatli",
-    "fiyat": 170,
-    "aciklama": "Tereyağlı taban ve limon kreması.",
+    "ad": "Dibek Kahvesi",
+    "kategori": "sicak-icecekler",
+    "fiyat": 260,
+    "aciklama": "Yumuşak içimli geleneksel dibek kahvesi.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 10,
-    "ad": "Islak brownie",
-    "kategori": "tatli",
-    "fiyat": 180,
-    "aciklama": "Bitter çikolata ve ceviz.",
+    "ad": "Sıcak Çikolata",
+    "kategori": "sicak-icecekler",
+    "fiyat": 340,
+    "aciklama": "Gerçek çikolata ve sıcak süt.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 11,
-    "ad": "San Sebastian",
-    "kategori": "tatli",
-    "fiyat": 210,
-    "aciklama": "Fırınlanmış peynirli tatlı.",
+    "ad": "Chai Tea Latte",
+    "kategori": "sicak-icecekler",
+    "fiyat": 360,
+    "aciklama": "Baharatlı siyah çay ve sıcak süt.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 12,
-    "ad": "Çilekli kup",
-    "kategori": "tatli",
-    "fiyat": 160,
-    "aciklama": "Taze çilek, beyaz çikolata ve krema.",
+    "ad": "Demleme Çay",
+    "kategori": "sicak-icecekler",
+    "fiyat": 120,
+    "aciklama": "Taze demlenmiş Karadeniz çayı.",
     "vejetaryen": true,
     "stokta": false
   },
   {
     "id": 13,
-    "ad": "Kaşarlı tost",
-    "kategori": "atistirmalik",
-    "fiyat": 145,
-    "aciklama": "Ekşi mayalı ekmek ve eski kaşar.",
+    "ad": "Iced Latte",
+    "kategori": "soguk-icecekler",
+    "fiyat": 350,
+    "aciklama": "Espresso, soğuk süt ve buz.",
     "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 14,
-    "ad": "Tavuklu dürüm",
-    "kategori": "atistirmalik",
-    "fiyat": 235,
-    "aciklama": "Izgara tavuk, roka ve yoğurtlu sos.",
-    "vejetaryen": false,
+    "ad": "Cold Brew",
+    "kategori": "soguk-icecekler",
+    "fiyat": 390,
+    "aciklama": "Soğuk demleme yöntemiyle hazırlanan kahve.",
+    "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 15,
-    "ad": "Köfte sandviç",
-    "kategori": "atistirmalik",
-    "fiyat": 260,
-    "aciklama": "Dana köfte ve karamelize soğan.",
-    "vejetaryen": false,
+    "ad": "Iced Americano",
+    "kategori": "soguk-icecekler",
+    "fiyat": 290,
+    "aciklama": "Espresso, soğuk su ve buz.",
+    "vejetaryen": true,
     "stokta": true
   },
   {
     "id": 16,
-    "ad": "Patates kızartması",
-    "kategori": "atistirmalik",
-    "fiyat": 120,
-    "aciklama": "Kekik ve deniz tuzu.",
+    "ad": "Iced Mocha",
+    "kategori": "soguk-icecekler",
+    "fiyat": 420,
+    "aciklama": "Espresso, soğuk süt ve Belçika çikolatası.",
     "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 17,
+    "ad": "Caramel Frappe",
+    "kategori": "soguk-icecekler",
+    "fiyat": 460,
+    "aciklama": "Buzlu kahve, karamel sosu ve krema.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 18,
+    "ad": "Ev Yapımı Limonata",
+    "kategori": "soguk-icecekler",
+    "fiyat": 320,
+    "aciklama": "Taze limon, nane yaprakları ve buz.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 19,
+    "ad": "Çilekli Smoothie",
+    "kategori": "soguk-icecekler",
+    "fiyat": 450,
+    "aciklama": "Taze çilek ve yoğurt ile hazırlanan smoothie.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 20,
+    "ad": "Mango Smoothie",
+    "kategori": "soguk-icecekler",
+    "fiyat": 480,
+    "aciklama": "Tropikal mango, muz ve Hindistan cevizi sütü.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 21,
+    "ad": "Çikolatalı Milkshake",
+    "kategori": "soguk-icecekler",
+    "fiyat": 440,
+    "aciklama": "Çikolatalı dondurma, süt ve çikolata sosu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 22,
+    "ad": "Vanilla Milkshake",
+    "kategori": "soguk-icecekler",
+    "fiyat": 420,
+    "aciklama": "Vanilyalı dondurma, süt ve krema.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 23,
+    "ad": "Virgin Mojito",
+    "kategori": "soguk-icecekler",
+    "fiyat": 490,
+    "aciklama": "Taze nane, misket limonu, soda ve buz.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 24,
+    "ad": "Velmora Sunset Mocktail",
+    "kategori": "soguk-icecekler",
+    "fiyat": 590,
+    "aciklama": "Mango, portakal ve nar şurubuyla hazırlanan özel alkolsüz kokteyl.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 25,
+    "ad": "Velmora Serpme Kahvaltı",
+    "kategori": "kahvaltilar",
+    "fiyat": 2000,
+    "aciklama": "İki kişilik zengin Ege ve Akdeniz kahvaltısı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 26,
+    "ad": "Akdeniz Kahvaltı Tabağı",
+    "kategori": "kahvaltilar",
+    "fiyat": 890,
+    "aciklama": "Peynir çeşitleri, zeytin, yumurta ve taze sebzeler.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 27,
+    "ad": "Avokadolu Tost",
+    "kategori": "kahvaltilar",
+    "fiyat": 650,
+    "aciklama": "Ekşi mayalı ekmek, avokado ve poşe yumurta.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 28,
+    "ad": "Eggs Benedict",
+    "kategori": "kahvaltilar",
+    "fiyat": 790,
+    "aciklama": "Poşe yumurta, kızarmış ekmek ve Hollandez sos.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 29,
+    "ad": "Somonlu Kruvasan",
+    "kategori": "kahvaltilar",
+    "fiyat": 850,
+    "aciklama": "Tereyağlı kruvasan, füme somon ve krem peynir.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 30,
+    "ad": "Geleneksel Menemen",
+    "kategori": "kahvaltilar",
+    "fiyat": 490,
+    "aciklama": "Taze domates, yeşil biber ve çiftlik yumurtası.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 31,
+    "ad": "Sucuklu Yumurta",
+    "kategori": "kahvaltilar",
+    "fiyat": 590,
+    "aciklama": "Dana sucuk ve tereyağında pişirilmiş yumurta.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 32,
+    "ad": "Üç Peynirli Omlet",
+    "kategori": "kahvaltilar",
+    "fiyat": 550,
+    "aciklama": "Cheddar, kaşar ve beyaz peynirli omlet.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 33,
+    "ad": "Orman Meyveli Pancake",
+    "kategori": "kahvaltilar",
+    "fiyat": 690,
+    "aciklama": "Yumuşak pancake, orman meyveleri ve akçaağaç şurubu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 34,
+    "ad": "Tropikal Granola Bowl",
+    "kategori": "kahvaltilar",
+    "fiyat": 620,
+    "aciklama": "Ev yapımı granola, yoğurt ve tropikal meyveler.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 35,
+    "ad": "Fransız Kahvaltısı",
+    "kategori": "kahvaltilar",
+    "fiyat": 790,
+    "aciklama": "Kruvasan, reçel, tereyağı ve taze portakal suyu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 36,
+    "ad": "Velmora Royal Breakfast",
+    "kategori": "kahvaltilar",
+    "fiyat": 2000,
+    "aciklama": "İki kişilik özel kahvaltı, füme somon, seçkin peynirler ve taze meyveler.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 37,
+    "ad": "Velmora Signature Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 1190,
+    "aciklama": "200 gram dana köfte, özel Velmora sosu ve cheddar.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 38,
+    "ad": "Double Smash Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 1090,
+    "aciklama": "İki dana köfte, çift cheddar ve karamelize soğan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 39,
+    "ad": "Truffle Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 1390,
+    "aciklama": "Dana köfte, trüf mantarlı sos ve parmesan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 40,
+    "ad": "Classic Cheeseburger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 790,
+    "aciklama": "Dana köfte, cheddar, turşu ve burger sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 41,
+    "ad": "BBQ Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 990,
+    "aciklama": "Dana köfte, barbekü sosu ve çıtır soğan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 42,
+    "ad": "Crispy Chicken Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 750,
+    "aciklama": "Çıtır tavuk, taze marul ve özel sos.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 43,
+    "ad": "Akdeniz Vegan Burger",
+    "kategori": "burger-sandvicler",
+    "fiyat": 820,
+    "aciklama": "Bitkisel köfte, avokado ve közlenmiş sebzeler.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 44,
+    "ad": "Steak Sandwich",
+    "kategori": "burger-sandvicler",
+    "fiyat": 1290,
+    "aciklama": "Dilimlenmiş dana bonfile, roka ve hardal sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 45,
+    "ad": "Velmora Club Sandwich",
+    "kategori": "burger-sandvicler",
+    "fiyat": 890,
+    "aciklama": "Izgara tavuk, yumurta, cheddar ve taze sebzeler.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 46,
+    "ad": "Füme Somon Sandviç",
+    "kategori": "burger-sandvicler",
+    "fiyat": 1090,
+    "aciklama": "Füme somon, krem peynir, roka ve avokado.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 47,
+    "ad": "Izgara Tavuklu Wrap",
+    "kategori": "burger-sandvicler",
+    "fiyat": 690,
+    "aciklama": "Izgara tavuk, renkli biberler ve özel yoğurt sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 48,
+    "ad": "İtalyan Panini",
+    "kategori": "burger-sandvicler",
+    "fiyat": 850,
+    "aciklama": "Mozzarella, pesto sos, domates ve fesleğen.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 49,
+    "ad": "Margherita Pizza",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 790,
+    "aciklama": "Domates sosu, mozzarella ve taze fesleğen.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 50,
+    "ad": "Pepperoni Pizza",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 990,
+    "aciklama": "Dana pepperoni, mozzarella ve özel domates sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 51,
+    "ad": "Quattro Formaggi",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 1090,
+    "aciklama": "Mozzarella, parmesan, gorgonzola ve cheddar.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 52,
+    "ad": "Truffle Pizza",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 1490,
+    "aciklama": "Trüf mantarı, mozzarella, parmesan ve mantar sosu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 53,
+    "ad": "Akdeniz Pizza",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 890,
+    "aciklama": "Zeytin, közlenmiş sebzeler, beyaz peynir ve roka.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 54,
+    "ad": "Velmora Seafood Pizza",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 1690,
+    "aciklama": "Karides, kalamar, mozzarella ve sarımsaklı sos.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 55,
+    "ad": "Fettuccine Alfredo",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 890,
+    "aciklama": "Kremalı parmesan soslu fettuccine makarna.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 56,
+    "ad": "Spaghetti Bolognese",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 950,
+    "aciklama": "Dana kıymalı domates sosu ve parmesan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 57,
+    "ad": "Penne Arrabbiata",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 690,
+    "aciklama": "Acılı domates sosu, sarımsak ve taze fesleğen.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 58,
+    "ad": "Pesto Linguine",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 850,
+    "aciklama": "Taze fesleğenli pesto sos, çam fıstığı ve parmesan.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 59,
+    "ad": "Karidesli Linguine",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 1390,
+    "aciklama": "Karides, sarımsak, zeytinyağı ve limon sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 60,
+    "ad": "Velmora Truffle Ravioli",
+    "kategori": "pizza-makarnalar",
+    "fiyat": 1590,
+    "aciklama": "Peynir dolgulu ravioli, trüf sosu ve parmesan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 61,
+    "ad": "Sezar Salata",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 690,
+    "aciklama": "Izgara tavuk, marul, parmesan ve Sezar sosu.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 62,
+    "ad": "Akdeniz Salatası",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 590,
+    "aciklama": "Taze yeşillikler, zeytin, domates ve beyaz peynir.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 63,
+    "ad": "Avokado ve Kinoa Salatası",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 790,
+    "aciklama": "Kinoa, avokado, renkli sebzeler ve limon sosu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 64,
+    "ad": "Izgara Somon Salatası",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 1190,
+    "aciklama": "Izgara somon, roka, avokado ve nar taneleri.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 65,
+    "ad": "Burrata Salatası",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 990,
+    "aciklama": "İtalyan burrata peyniri, domates ve fesleğen.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 66,
+    "ad": "Trüflü Parmesan Patates",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 490,
+    "aciklama": "Çıtır patates, trüf yağı ve rendelenmiş parmesan.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 67,
+    "ad": "Mozzarella Sticks",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 450,
+    "aciklama": "Çıtır kaplamalı mozzarella ve domates sosu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 68,
+    "ad": "Crispy Chicken Bites",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 590,
+    "aciklama": "Çıtır tavuk parçaları ve özel dip soslar.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 69,
+    "ad": "Velmora Nachos",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 690,
+    "aciklama": "Mısır cipsi, cheddar, jalapeno ve guacamole.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 70,
+    "ad": "Çıtır Kalamar",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 890,
+    "aciklama": "Altın renginde kızartılmış kalamar ve tarator sos.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 71,
+    "ad": "Tereyağlı Jumbo Karides",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 1290,
+    "aciklama": "Sarımsak ve tereyağı ile hazırlanan jumbo karides.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 72,
+    "ad": "Velmora Royal Atıştırmalık Tabağı",
+    "kategori": "salata-atistirmaliklar",
+    "fiyat": 1790,
+    "aciklama": "Çıtır tavuk, kalamar, mozzarella, patates ve özel soslar.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 73,
+    "ad": "San Sebastian Cheesecake",
+    "kategori": "tatlilar",
+    "fiyat": 590,
+    "aciklama": "Kremamsı cheesecake ve Belçika çikolatası.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 74,
+    "ad": "İtalyan Tiramisu",
+    "kategori": "tatlilar",
+    "fiyat": 550,
+    "aciklama": "Mascarpone kreması, espresso ve kakao.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 75,
+    "ad": "Belçika Çikolatalı Brownie",
+    "kategori": "tatlilar",
+    "fiyat": 490,
+    "aciklama": "Yoğun çikolatalı brownie ve vanilyalı dondurma.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 76,
+    "ad": "Velmora Royal Waffle",
+    "kategori": "tatlilar",
+    "fiyat": 790,
+    "aciklama": "Taze meyveler, Belçika çikolatası ve dondurma.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 77,
+    "ad": "Çikolatalı Sufle",
+    "kategori": "tatlilar",
+    "fiyat": 590,
+    "aciklama": "Akışkan çikolata dolgusu ve vanilyalı dondurma.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 78,
+    "ad": "Lotus Cheesecake",
+    "kategori": "tatlilar",
+    "fiyat": 620,
+    "aciklama": "Karamelize bisküvi ve özel cheesecake kreması.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 79,
+    "ad": "Dubai Çikolatalı Pasta",
+    "kategori": "tatlilar",
+    "fiyat": 890,
+    "aciklama": "Antep fıstığı, çıtır kadayıf ve sütlü çikolata.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 80,
+    "ad": "Fransız Creme Brulee",
+    "kategori": "tatlilar",
+    "fiyat": 690,
+    "aciklama": "Vanilyalı krema ve karamelize şeker tabakası.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 81,
+    "ad": "Antep Fıstıklı Baklava",
+    "kategori": "tatlilar",
+    "fiyat": 650,
+    "aciklama": "Tereyağlı geleneksel Antep fıstıklı baklava.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 82,
+    "ad": "Tropikal Meyve Tabağı",
+    "kategori": "tatlilar",
+    "fiyat": 990,
+    "aciklama": "Mango, ananas, ejder meyvesi ve mevsim meyveleri.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 83,
+    "ad": "İtalyan Gelato",
+    "kategori": "tatlilar",
+    "fiyat": 450,
+    "aciklama": "Üç top özel İtalyan usulü dondurma.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 84,
+    "ad": "Velmora Signature Dessert",
+    "kategori": "tatlilar",
+    "fiyat": 1490,
+    "aciklama": "Çikolata, Antep fıstığı ve özel tatlılardan oluşan şef tabağı.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 85,
+    "ad": "Efes Pilsen 50 cl",
+    "kategori": "biralar",
+    "fiyat": 490,
+    "aciklama": "Soğuk servis edilen klasik lager bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 86,
+    "ad": "Efes Malt 50 cl",
+    "kategori": "biralar",
+    "fiyat": 520,
+    "aciklama": "Yüzde yüz malt bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 87,
+    "ad": "Bomonti Filtresiz 50 cl",
+    "kategori": "biralar",
+    "fiyat": 590,
+    "aciklama": "Filtresiz ve yoğun aromalı bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 88,
+    "ad": "Tuborg Gold 50 cl",
+    "kategori": "biralar",
+    "fiyat": 490,
+    "aciklama": "Altın renkli klasik lager bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 89,
+    "ad": "Carlsberg 50 cl",
+    "kategori": "biralar",
+    "fiyat": 590,
+    "aciklama": "Danimarka tarzı premium lager.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 90,
+    "ad": "Heineken 33 cl",
+    "kategori": "biralar",
+    "fiyat": 650,
+    "aciklama": "Hollanda menşeli premium lager.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 91,
+    "ad": "Corona Extra 33 cl",
+    "kategori": "biralar",
+    "fiyat": 750,
+    "aciklama": "Meksika birası, lime dilimi ile servis edilir.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 92,
+    "ad": "Budweiser 33 cl",
+    "kategori": "biralar",
+    "fiyat": 690,
+    "aciklama": "Amerikan tarzı lager bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 93,
+    "ad": "Beck's 33 cl",
+    "kategori": "biralar",
+    "fiyat": 650,
+    "aciklama": "Alman tarzı pilsner bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 94,
+    "ad": "Hoegaarden 33 cl",
+    "kategori": "biralar",
+    "fiyat": 790,
+    "aciklama": "Belçika tarzı aromatik buğday birası.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 95,
+    "ad": "Guinness Draught 44 cl",
+    "kategori": "biralar",
+    "fiyat": 990,
+    "aciklama": "İrlanda menşeli koyu renkli stout bira.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 96,
+    "ad": "Duvel 33 cl",
+    "kategori": "biralar",
+    "fiyat": 1190,
+    "aciklama": "Belçika menşeli güçlü karakterli golden ale.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 97,
+    "ad": "Kavaklıdere Selection Kırmızı 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Dolgun gövdeli yerli kırmızı şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 98,
+    "ad": "Doluca Sarafin Merlot 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Meyvemsi aromalara sahip kırmızı şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 99,
+    "ad": "Doluca Sarafin Chardonnay 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Zengin aromalı premium beyaz şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 100,
+    "ad": "Kavaklıdere Egeo Rosé 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Meyvemsi ve ferah roze şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 101,
+    "ad": "Whispering Angel Rosé 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Fransız Provence bölgesinden premium roze.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 102,
+    "ad": "Cloudy Bay Sauvignon Blanc 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Yeni Zelanda menşeli aromatik beyaz şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 103,
+    "ad": "Antinori Tignanello 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Toskana bölgesinden prestijli kırmızı şarap.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 104,
+    "ad": "Moët & Chandon Brut Impérial 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Fransız klasik brut şampanya.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 105,
+    "ad": "Moët & Chandon Rosé Impérial 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Kırmızı meyve aromalı roze şampanya.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 106,
+    "ad": "Veuve Clicquot Brut 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Fransız premium brut şampanya.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 107,
+    "ad": "Dom Pérignon Vintage 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Özel rekolteli prestij şampanyası.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 108,
+    "ad": "Louis Roederer Cristal 75 cl",
+    "kategori": "saraplar",
+    "fiyat": 2000,
+    "aciklama": "Louis Roederer prestij serisi şampanya.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 109,
+    "ad": "Classic Mojito",
+    "kategori": "kokteyller",
+    "fiyat": 890,
+    "aciklama": "Bacardi Carta Blanca, taze nane ve lime.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 110,
+    "ad": "Premium Margarita",
+    "kategori": "kokteyller",
+    "fiyat": 1290,
+    "aciklama": "Patron Silver, Cointreau ve taze lime.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 111,
+    "ad": "Espresso Martini",
+    "kategori": "kokteyller",
+    "fiyat": 1190,
+    "aciklama": "Grey Goose, Kahlua ve taze espresso.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 112,
+    "ad": "Classic Negroni",
+    "kategori": "kokteyller",
+    "fiyat": 1090,
+    "aciklama": "Tanqueray, Campari ve kırmızı vermut.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 113,
+    "ad": "Aperol Spritz",
+    "kategori": "kokteyller",
+    "fiyat": 990,
+    "aciklama": "Aperol, prosecco, soda ve portakal.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 114,
+    "ad": "Premium Old Fashioned",
+    "kategori": "kokteyller",
+    "fiyat": 1490,
+    "aciklama": "Woodford Reserve, Angostura ve portakal.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 115,
+    "ad": "Long Island Iced Tea",
+    "kategori": "kokteyller",
+    "fiyat": 1390,
+    "aciklama": "Absolut, Gordon's, Bacardi, tekila ve narenciye.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 116,
+    "ad": "Pornstar Martini",
+    "kategori": "kokteyller",
+    "fiyat": 1290,
+    "aciklama": "Absolut Vanilia, çarkıfelek meyvesi ve prosecco.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 117,
+    "ad": "Tropical Pina Colada",
+    "kategori": "kokteyller",
+    "fiyat": 1090,
+    "aciklama": "Bacardi, Hindistan cevizi ve ananas.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 118,
+    "ad": "Luxury Whiskey Sour",
+    "kategori": "kokteyller",
+    "fiyat": 1390,
+    "aciklama": "Maker's Mark, limon ve aromatik bitter.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 119,
+    "ad": "Velmora Sunset Signature",
+    "kategori": "kokteyller",
+    "fiyat": 1890,
+    "aciklama": "Belvedere, tropikal meyveler ve özel Velmora aroması.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 120,
+    "ad": "Velmora Royal Champagne Cocktail",
+    "kategori": "kokteyller",
+    "fiyat": 2000,
+    "aciklama": "Moet & Chandon, Hennessy ve özel narenciye aroması.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 121,
+    "ad": "Johnnie Walker Red Label 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 690,
+    "aciklama": "İskoç harman viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 122,
+    "ad": "Johnnie Walker Black Label 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 990,
+    "aciklama": "12 yıllık İskoç harman viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 123,
+    "ad": "Jack Daniel's Old No. 7 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 890,
+    "aciklama": "Klasik Tennessee viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 124,
+    "ad": "Chivas Regal 12 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 1090,
+    "aciklama": "12 yıllık İskoç harman viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 125,
+    "ad": "Chivas Regal 18 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 1790,
+    "aciklama": "18 yıllık premium İskoç viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 126,
+    "ad": "Jameson Irish Whiskey 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 890,
+    "aciklama": "Üç kez damıtılmış İrlanda viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 127,
+    "ad": "Glenfiddich 15 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 1990,
+    "aciklama": "15 yıllık single malt İskoç viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 128,
+    "ad": "Lagavulin 16 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 2000,
+    "aciklama": "Yoğun isli karaktere sahip single malt viski.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 129,
+    "ad": "The Macallan 18 5 cl",
+    "kategori": "viskiler",
+    "fiyat": 2000,
+    "aciklama": "18 yıllık premium single malt İskoç viskisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 130,
+    "ad": "Johnnie Walker Blue Label 70 cl",
+    "kategori": "viskiler",
+    "fiyat": 2000,
+    "aciklama": "Johnnie Walker prestij serisi, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 131,
+    "ad": "Royal Salute 21 70 cl",
+    "kategori": "viskiler",
+    "fiyat": 2000,
+    "aciklama": "21 yıllık lüks İskoç harman viskisi, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 132,
+    "ad": "The Macallan 25 70 cl",
+    "kategori": "viskiler",
+    "fiyat": 2000,
+    "aciklama": "25 yıllık prestij single malt viski, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 133,
+    "ad": "Yeni Rakı 8 cl",
+    "kategori": "rakilar",
+    "fiyat": 690,
+    "aciklama": "Klasik Yeni Rakı, duble servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 134,
+    "ad": "Yeni Rakı 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Klasik Yeni Rakı, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 135,
+    "ad": "Yeni Rakı Yeni Seri 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Yeni Seri rakı, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 136,
+    "ad": "Yeni Rakı Âlâ 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Yeni Rakı premium serisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 137,
+    "ad": "Tekirdağ Rakısı 8 cl",
+    "kategori": "rakilar",
+    "fiyat": 790,
+    "aciklama": "Klasik Tekirdağ Rakısı, duble servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 138,
+    "ad": "Tekirdağ Altın Seri 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Tekirdağ Rakısı Altın Seri, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 139,
+    "ad": "Tekirdağ No. 10 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Tekirdağ premium rakı serisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 140,
+    "ad": "Beylerbeyi Göbek 8 cl",
+    "kategori": "rakilar",
+    "fiyat": 1190,
+    "aciklama": "Beylerbeyi Göbek Rakısı, duble servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 141,
+    "ad": "Beylerbeyi Göbek 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Beylerbeyi Göbek Rakısı, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 142,
+    "ad": "Efe Gold 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Efe Rakı Gold serisi, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 143,
+    "ad": "Efe 5 Yıllık 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Beş yıl dinlendirilmiş özel seri rakı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 144,
+    "ad": "Kulüp Rakısı 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Geleneksel Kulüp Rakısı, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 145,
+    "ad": "Yeni Rakı Uzun Demleme 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Yeni Rakı özel üretim serisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 146,
+    "ad": "Yeni Rakı 100 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Klasik Yeni Rakı, bir litrelik şişe.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 147,
+    "ad": "Tekirdağ Altın Seri 100 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Altın Seri, bir litrelik şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 148,
+    "ad": "Beylerbeyi Göbek 100 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Beylerbeyi Göbek, bir litrelik şişe.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 149,
+    "ad": "Beylerbeyi Teragold 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Beylerbeyi özel seri rakı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 150,
+    "ad": "Beylerbeyi Mavi 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Beylerbeyi Mavi serisi rakı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 151,
+    "ad": "Efe Yaş Üzüm 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Yaş üzümden üretilen Efe Rakı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 152,
+    "ad": "Efe Kara Efe 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Efe Rakı özel üretim serisi.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 153,
+    "ad": "Sarı Zeybek 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Sarı Zeybek rakı, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 154,
+    "ad": "Sarı Zeybek 3 Meşe 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Meşe fıçılarda dinlendirilen özel seri.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 155,
+    "ad": "Saki Siyah Üzüm 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Siyah üzümden üretilen özel rakı.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 156,
+    "ad": "Mercan Rakı 70 cl",
+    "kategori": "rakilar",
+    "fiyat": 2000,
+    "aciklama": "Mercan Rakı, klasik şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 157,
+    "ad": "Absolut Vodka 5 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 790,
+    "aciklama": "İsveç menşeli klasik votka.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 158,
+    "ad": "Grey Goose 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Fransız premium votka, şişe servis.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 159,
+    "ad": "Belvedere Vodka 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Polonya menşeli premium votka.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 160,
+    "ad": "Tanqueray London Dry Gin 5 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 890,
+    "aciklama": "Klasik London Dry cin.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 161,
+    "ad": "Hendrick's Gin 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Salatalık ve gül aromalı İskoç cini.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 162,
+    "ad": "Monkey 47 Gin 50 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "47 botanik bileşenli Alman cini.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 163,
+    "ad": "Bacardi Carta Blanca 5 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 790,
+    "aciklama": "Klasik beyaz rom.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 164,
+    "ad": "Captain Morgan Spiced Gold 5 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 890,
+    "aciklama": "Baharat ve vanilya aromalı rom bazlı içki.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 165,
+    "ad": "Ron Zacapa 23 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Guatemala menşeli premium rom.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 166,
+    "ad": "Patron Silver 5 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 1490,
+    "aciklama": "Mavi agavdan üretilen premium tekila.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 167,
+    "ad": "Don Julio 1942 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Meksika menşeli prestij anejo tekila.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 168,
+    "ad": "Clase Azul Reposado 70 cl",
+    "kategori": "diger-alkoller",
+    "fiyat": 2000,
+    "aciklama": "Özel seramik şişesinde premium tekila.",
+    "vejetaryen": false,
     "stokta": true
   }
 ]
