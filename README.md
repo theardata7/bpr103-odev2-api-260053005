@@ -14,11 +14,11 @@
 - Yayın Adresi (Ön Yüz): https://theardata7.github.io/bpr103-odev2-web-260053005/
 - API Adresi: Yerel geliştirme için http://localhost:3000
 
-## Velmora Beach Café • İlk gün
+## Velmora Beach Café • Geliştirme sürümü
 
 Velmora menüsü 13 kategoride 168 ürün içerir. Ödev 2 fiyat tavanı nedeniyle 48 fiyat 2000 TL ile sınırlandı. Node 24.2+ ile klasörde `npm ci` ardından `npm run dev` çalıştırın.
 
-Test için `npm test` çalıştırın. İlk sürümde yalnızca okuma yolları açıktır.
+Test için `npm test` çalıştırın. Ürün ve sipariş ekleme, güncelleme, silme ve okuma testleri vardır.
 
 | Yöntem | Yol | Sonuç |
 |---|---|---|
@@ -34,3 +34,18 @@ fetch('/api/urunler?kategori=sicak-icecekler&enFazlaFiyat=500&stokta=true&vejeta
 ```
 
 Kod ve test geliştirmede ChatGPT kullanıldı.
+
+## Ürün ve masa siparişi
+
+| Yöntem | Yol | Başarılı sonuç | Hatalı sonuç |
+|---|---|---|---|
+| POST | /api/urunler | 201 | 400 |
+| PUT | /api/urunler/:id | 200 | 400, 404 |
+| DELETE | /api/urunler/:id | 204 | 400, 404 |
+| GET | /api/siparisler | 200 | 400 |
+| GET | /api/siparisler/:id | 200 | 400, 404 |
+| POST | /api/siparisler | 201 | 400 |
+| PUT | /api/siparisler/:id | 200 | 400, 404 |
+| DELETE | /api/siparisler/:id | 204 | 400, 404 |
+
+Örnek: `{"masaNo":5,"kalemler":[{"urunId":1,"adet":2}]}` gövdesini POST /api/siparisler adresine gönderin. Güncel fiyatı server hesaplar; istemcinin toplam alanını dikkate almaz. Sipariş durumu hazırlanıyor → hazır → teslim edildi sırasıyla ilerler. Yalnızca hazırlanan sipariş iptal edilebilir. `?durum=hazir` ile liste sorgulanabilir. Testler geçici veri dizininde çalışır.
