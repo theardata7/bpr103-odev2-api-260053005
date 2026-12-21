@@ -1,11 +1,17 @@
 import {readFile, writeFile} from 'node:fs/promises'
+import {join} from 'node:path'
+
+function dosyaYolu(dosya) {
+  if (process.env.VERI_DIZINI) return join(process.env.VERI_DIZINI, dosya)
+  return new URL(dosya, import.meta.url)
+}
 
 async function oku(dosya) {
-  return JSON.parse(await readFile(new URL(dosya, import.meta.url), 'utf8'))
+  return JSON.parse(await readFile(dosyaYolu(dosya), 'utf8'))
 }
 
 function yaz(dosya, veri) {
-  return writeFile(new URL(dosya, import.meta.url), JSON.stringify(veri, null, 2) + '\n')
+  return writeFile(dosyaYolu(dosya), JSON.stringify(veri, null, 2) + '\n')
 }
 
 export const urunleriOku = () => oku('urunler.json')
