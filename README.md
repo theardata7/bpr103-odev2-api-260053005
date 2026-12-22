@@ -12,9 +12,9 @@
 - GitHub Kullanıcı Adı: theardata7
 - GitHub Repo Linki: https://github.com/theardata7/bpr103-odev2-api-260053005, https://github.com/theardata7/bpr103-odev2-web-260053005
 - Yayın Adresi (Ön Yüz): https://theardata7.github.io/bpr103-odev2-web-260053005/
-- API Adresi: Yerel geliştirme için http://localhost:3000
+- API Adresi: https://bpr103-odev2-api-260053005.onrender.com
 
-## Velmora Beach Café • Geliştirme sürümü
+## Velmora Beach Café • Render ve GitHub Pages
 
 Velmora menüsü 13 kategoride 168 ürün içerir. Ödev 2 fiyat tavanı nedeniyle 48 fiyat 2000 TL ile sınırlandı. Node 24.2+ ile klasörde `npm ci` ardından `npm run dev` çalıştırın.
 
